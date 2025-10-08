@@ -24,11 +24,11 @@ To perform data cleaning, exploratory data analysis (EDA), and visualization to 
 
 ## Key Insights
 - Top-selling product were:
-    Turmeric Powder/Arisina Pudi          26
-    Extra Virgin Olive Oil                15
-    Cow Ghee/Tuppa                        14
-    Soft Drink                            12
-    Colorsilk Hair Colour With Keratin    12  
+    Turmeric Powder/Arisina Pudi,          
+    Extra Virgin Olive Oil,               
+    Cow Ghee/Tuppa,                        
+    Soft Drink,                            
+    Colorsilk Hair Colour With Keratin,      
 - Product price does not significantly influence customer ratings in the dataset.
 - Majority of products were priced under ₹500.  
 
